@@ -1,0 +1,10 @@
+{
+    "book_id": "B002",
+    "created_at": "2026-05-13 14:08:10",
+    "updated_at": "2026-05-13 14:08:10",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "genre": "Dystopian",
+    "isborrowed": false
+}
